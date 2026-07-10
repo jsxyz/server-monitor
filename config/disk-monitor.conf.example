@@ -1,0 +1,25 @@
+# Telegram
+TELEGRAM_BOT_TOKEN="YOUR_BOT_TOKEN"
+TELEGRAM_CHAT_ID="YOUR_CHAT_ID"
+
+# Disk thresholds
+WARNING_THRESHOLD=85
+CRITICAL_THRESHOLD=95
+
+# Inode thresholds
+INODE_WARNING_THRESHOLD=85
+INODE_CRITICAL_THRESHOLD=95
+
+# Reminder interval in seconds (6 hours)
+REMINDER_INTERVAL=21600
+
+# Critical analysis
+TOP_DIRECTORIES_COUNT=8
+TOP_FILES_COUNT=8
+MIN_LARGE_FILE_SIZE="+100M"
+ANALYSIS_TIMEOUT=60
+
+# Runtime paths
+STATE_DIR="/var/lib/disk-monitor"
+LOG_FILE="/var/log/disk-monitor.log"
+LOCK_FILE="/run/disk-monitor.lock"

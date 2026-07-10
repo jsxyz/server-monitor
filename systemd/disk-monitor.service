@@ -1,0 +1,13 @@
+[Unit]
+Description=Disk and Inode Monitoring with Telegram Alerts
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/disk-monitor.sh
+User=root
+Group=root
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

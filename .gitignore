@@ -1,0 +1,5 @@
+*.log
+*.state
+.env
+.idea/
+.vscode/
